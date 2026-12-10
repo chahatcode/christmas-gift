@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff1f6">
+<title>A Little Christmas for Pari ♡</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="snow" id="snow"></div>
+<main>
+<section class="page active" id="welcome">
+ <div class="hero">
+  <h1>Merry Christmas!</h1>
+  <button class="image-entry" onclick="heartBurst(event);go('letter')" aria-label="Come on in">
+   <img src="images/image_01.png" alt="A cute Christmas cat with a bouquet and present">
+  </button>
+ </div>
+</section>
+<section class="page" id="letter">
+ <div id="scratchWrap"><article class="card" id="scratchNote">
+   <p>Merry Christmas, picu chungu. 🎄</p>
+   <p>Funny how we went from complete strangers to knowing a suspicious amount about each other lmaoo. Somewhere between random talks, silly jokes and our little chaos, you became someone I'm genuinely glad to have around.</p>
+   <p>I hope life gives my tingu lots of reasons to smile, soft days, good surprises, and people who make everything feel a little lighter. And never forget—you don't have to change a thing to be appreciated. Your weird little self is already more than enough. ♡</p>
+   <p>Here's to more conversations, more inside jokes, and hopefully meeting properly someday. Have the sweetest Christmas, chungu. You deserve all the lovely things. 🎀</p>
+  </article></div>
+ <div class="navrow" style="display:flex;justify-content:space-between;gap:16px"><button onclick="previous()" aria-label="Previous page">← Previous</button><button onclick="next()" aria-label="Next page">Next →</button></div>
+</section>
+<section class="page" id="memories">
+ <div class="gift-launch-area">
+  <button class="big-gift" onclick="openVideoGift(event)" aria-label="Open your video gift"><img class="gift-png" src="images/image_02.png" alt="Cute Christmas present"><small class="gift-caption-glow">A little gift for you</small></button>
+ </div>
+ <div class="video-gift-modal" id="videoGiftModal" aria-hidden="true">
+  <div class="video-gift-panel">
+   <button class="gift-close" onclick="closeVideoGift()" aria-label="Close videos">×</button>
+   <h2>Your little video gift 🎀</h2>
+   <div class="grid" id="gallery">
+  <div class="memory"><video class="page-video" controls playsinline preload="metadata" onclick="goFull(this)" poster="" src="videos/video_01.mp4"></video><h3>GOD'S EEPIEST SOLDIER</h3></div>
+  <div class="memory"><video class="page-video" controls playsinline preload="metadata" onclick="goFull(this)" poster="" src="videos/video_02.mp4"></video><h3>My fav song</h3></div>
+  <div class="memory"><video class="page-video" controls playsinline preload="metadata" onclick="goFull(this)" poster="" src="videos/video_03.mp4"></video><h3>cause you are pretty and this is my fav song lol</h3></div>
+  <div class="memory memory-big"><video class="page-video" controls playsinline preload="metadata" onclick="goFull(this)" poster="" src="videos/video_04.mp4"></video><h3>YOUR FAV SONG LOL</h3></div>
+  </div>
+ </div>
+</section>
+<section class="page" id="kiss">
+ <div class="kiss-card">
+  <img class="kiss-image" src="images/image_03.webp" alt="Cute pixel-art couple with a heart">
+  <h2>A KISSI FOR YOU 😘</h2>
+  <p>love you</p>
+ </div>
+</section>
+<div class="backtop"><button onclick="previous()" aria-label="Previous page">← Previous</button><button onclick="next()" aria-label="Next page">Next →</button></div>
+</main>
+<script src="script.js" defer></script>
+</body>
+</html>
