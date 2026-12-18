@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e85d7a">
+<title>A Little Christmas for Pari ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Nunito:wght@400;600;700&family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="pg-welcome">
+<div class="bg bg-photo"></div><div class="bg bg-doodle"></div><div class="bg bg-gift"></div><div class="bg bg-kiss"></div><div class="bg bg-hug"></div><div class="bg bg-twinu"></div><div class="bg bg-wish"></div><div class="bg bg-veil"></div>
+<div class="snow" id="snow" aria-hidden="true"></div>
+<audio id="bgm" src="audio/about-you.m4a" loop preload="auto"></audio>
+<div class="music-ctl" id="musicCtl"><button id="muteBtn" type="button"></button></div>
+
+<main>
+ <section class="page active" id="welcome">
+  <div class="hero">
+   <h1 id="merrySign">Merry<br>Christmas!</h1>
+   <div class="enter">
+    <button class="image-entry" onclick="heartBurst(event);go('letter')" aria-label="Come on in"><img src="images/image_01.png" alt="A cute Christmas cat with a bouquet and present"></button>
+    <p class="hint">tap the kitty ♡</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="page" id="letter">
+  <article class="card letter-card">
+   <p>Funny how we went from complete strangers to knowing a suspicious amount about each other lmaoo. Somewhere between random talks, silly jokes and our little chaos, you became someone I'm genuinely glad to have around.</p>
+   <p>I hope life gives you lots of reasons to smile, soft days, good surprises, and people who make everything feel a little lighter. And never forget—you don't have to change a thing to be appreciated. Your weird little self is already more than enough. ♡</p>
+   <p>I hope this Christmas brings you the kind of happiness that stays even after the festive lights go out. I hope you get to experience so many little moments that make you smile for no reason, and that even on your bad days, you always have something to look forward to. You deserve to be cared for, understood, and reminded of how lovely you are, even when you don't see it yourself.</p>
+   <p>And honestly, I'm really glad our paths crossed. Who would've thought a random stranger would end up becoming my twinu lol someone I'd genuinely want to see happy and make more memories with.</p>
+   <p>Here's to more conversations, more inside jokes, more random bakchodi, and hopefully meeting properly someday. Have the sweetest Christmas, tingu. You deserve all the lovely things. 🎀</p>
+   <p>And always remember, I'm here for you anytime, anywhere. Whether it's a silly little rant, a bad day, overthinking at 3 am, or something that's genuinely bothering you, you can always talk to me. And please never feel like you're wasting my time by sharing your problems or talking about what's on your mind. You're not a burden, not even a little. You don't have to keep everything to yourself or pretend you're okay when you're not. I'll always be happy to listen, even if I can't  fix everything. ♡</p>
+  </article>
+ </section>
+
+ <section class="page" id="memories">
+  <div class="gift-launch-area">
+   <button class="big-gift" onclick="openVideoGift(event)" aria-label="Open your video gift"><img class="gift-png" src="images/gift_cat.png" alt="A sad little cat peeking out of a white present with a purple bow"></button>
+  </div>
+ </section>
+
+ <section class="page" id="twinu">
+  <h2 class="twinu-title">WHY YOU ARE MY TWINU 😘</h2>
+  <p class="twinu-hint">tap a card to open it ♡</p>
+  <div class="twinu-grid">
+   <article class="tcard" tabindex="0" role="button" aria-pressed="false" aria-label="Reveal card 1">
+    <div class="tcard-inner">
+     <div class="tface tfront"><img class="front-cat" src="images/card_cat.png" alt="" draggable="false"><span class="tap">tap me ♡</span></div>
+     <div class="tface tback"><p><span class="hl">You're my twinu because I feel like we share the same braincell lmaooo. The way we think, our humour, our random conversations and the amount of stupidity we both have lol</span></p><img class="tcard-cat" src="images/card_cat.png" alt="" draggable="false"></div>
+    </div>
+   </article>
+   <article class="tcard" tabindex="0" role="button" aria-pressed="false" aria-label="Reveal card 2">
+    <div class="tcard-inner">
+     <div class="tface tfront"><img class="front-cat" src="images/card_cat.png" alt="" draggable="false"><span class="tap">tap me ♡</span></div>
+     <div class="tface tback"><p><span class="hl">It's how I can tell you the most random things without thinking twice, how even the most boring conversations somehow become fun with you.</span></p><img class="tcard-cat" src="images/card_cat.png" alt="" draggable="false"></div>
+    </div>
+   </article>
+   <article class="tcard" tabindex="0" role="button" aria-pressed="false" aria-label="Reveal card 3">
+    <div class="tcard-inner">
+     <div class="tface tfront"><img class="front-cat" src="images/card_cat.png" alt="" draggable="false"><span class="tap">tap me ♡</span></div>
+     <div class="tface tback"><p><span class="hl">love how comfortable i've become with you lol</span></p><img class="tcard-cat" src="images/card_cat.png" alt="" draggable="false"></div>
+    </div>
+   </article>
+   <article class="tcard" tabindex="0" role="button" aria-pressed="false" aria-label="Reveal card 4">
+    <div class="tcard-inner">
+     <div class="tface tfront"><img class="front-cat" src="images/card_cat.png" alt="" draggable="false"><span class="tap">tap me ♡</span></div>
+     <div class="tface tback"><p><span class="hl">I love how we can go from laughing over the dumbest things to having the deepest conversations.</span></p><img class="tcard-cat" src="images/card_cat.png" alt="" draggable="false"></div>
+    </div>
+   </article>
+   <article class="tcard" tabindex="0" role="button" aria-pressed="false" aria-label="Reveal card 5">
+    <div class="tcard-inner">
+     <div class="tface tfront"><img class="front-cat" src="images/card_cat.png" alt="" draggable="false"><span class="tap">tap me ♡</span></div>
+     <div class="tface tback"><p><span class="hl">somehow, despite being two different people, we have so many little things in common.</span></p><img class="tcard-cat" src="images/card_cat.png" alt="" draggable="false"></div>
+    </div>
+   </article>
+   <article class="tcard" tabindex="0" role="button" aria-pressed="false" aria-label="Reveal card 6">
+    <div class="tcard-inner">
+     <div class="tface tfront"><img class="front-cat" src="images/card_cat.png" alt="" draggable="false"><span class="tap">tap me ♡</span></div>
+     <div class="tface tback"><p><span class="hl">No matter how many people I meet or how many connections I make, nobody could ever take your place. There's just something about you that makes you my favourite human, and I wouldn't trade my twinu for anything. You're special to me, luv u more always.</span></p><img class="tcard-cat" src="images/card_cat.png" alt="" draggable="false"></div>
+    </div>
+   </article>
+  </div>
+ </section>
+
+ <section class="page" id="wish">
+  <h2 class="wish-title">MAKE A WISH</h2>
+  <p class="wish-hint">write it down and watch it float up to the sky ♡</p>
+  <form class="wish-form" id="wishForm" novalidate>
+   <input type="text" id="wishName" name="name" maxlength="40" placeholder="your name (or anything you like)" aria-label="Your name" autocomplete="off">
+   <textarea id="wishText" name="wish" rows="5" maxlength="800" placeholder="write your wish here..." aria-label="Your wish"></textarea>
+   <input type="text" id="wishHoney" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
+   <button type="submit" id="wishBtn">send my wish 🏮</button>
+   <p class="wish-status" id="wishStatus" role="status" aria-live="polite"></p>
+  </form>
+ </section>
+
+ <section class="page" id="kiss">
+  <figure class="polaroid">
+   <div class="kiss-wrap"><img class="kiss-image" src="images/image_03.webp" alt="Cute pixel-art couple"><svg class="float-heart" viewBox="0 0 7 6" aria-hidden="true" shape-rendering="crispEdges"><path fill="#e0364f" d="M1 0h2v1H1zM4 0h2v1H4zM0 1h7v2H0zM1 3h5v1H1zM2 4h3v1H2zM3 5h1v1H3z"/></svg></div>
+   <figcaption><h2>A KISSI FOR YOU <span class="kiss-egg" role="button" tabindex="0" aria-label="Send a kiss">😘</span></h2><p>love you</p></figcaption>
+  </figure>
+ </section>
+
+ <section class="page" id="hug">
+  <figure class="polaroid tilt-right">
+   <img class="kiss-image" src="images/image_04.png" alt="Cute cat with big eyes and open arms asking for a hug">
+  </figure>
+ </section>
+</main>
+
+<div class="lantern-sky" id="lanternSky" aria-hidden="true"></div>
+
+<nav class="dock" id="dock" aria-label="Pages">
+ <button class="dock-btn" id="prevBtn" onclick="previous()" aria-label="Previous page">←</button>
+ <div class="dots" id="dots"></div>
+ <button class="dock-btn" id="nextBtn" onclick="next()" aria-label="Next page">→</button>
+</nav>
+
+<div class="video-gift-modal" id="videoGiftModal" aria-hidden="true">
+ <div class="video-gift-panel">
+  <button class="gift-close" onclick="closeVideoGift()" aria-label="Close videos">×</button>
+  <div class="grid" id="gallery">
+   <div class="memory"><video class="page-video" controls playsinline preload="metadata" onclick="goFull(this)" src="videos/video_01.mp4"></video><h3>GOD'S EEPIEST SOLDIER</h3></div>
+   <div class="memory"><video class="page-video" controls playsinline preload="metadata" onclick="goFull(this)" src="videos/video_02.mp4"></video><h3>My fav song</h3></div>
+   <div class="memory"><video class="page-video" controls playsinline preload="metadata" onclick="goFull(this)" src="videos/video_03.mp4"></video><h3>cause you are pretty and this is my fav song lol</h3></div>
+   <div class="memory"><video class="page-video" controls playsinline preload="metadata" onclick="goFull(this)" src="videos/video_04.mp4"></video><h3>OUR FAV SONG LOL</h3></div>
+  </div>
+ </div>
+</div>
+<div class="egg-modal" id="eggModal" aria-hidden="true"><div class="egg-stage" id="eggStage"><img src="images/cat_kiss.gif" alt="A cat blowing you a kiss"></div></div>
+<script src="script.js" defer></script>
+</body>
+</html>
